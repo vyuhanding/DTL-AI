@@ -1,0 +1,20 @@
+[2026-06-02T07:34:46.678Z] Using existing opened portal page from login session.
+[2026-06-02T07:34:46.898Z] Searching lab: ding0602-e-1
+[2026-06-02T07:34:47.006Z] Opened lab directly from current page: ding0602-e-1
+[2026-06-02T07:34:47.007Z] Opening Add VM flow (attempt 1/4).
+[2026-06-02T07:34:54.429Z] Clicked Add using generic selectors.
+[2026-06-02T07:34:54.446Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-02T07:35:07.348Z] Refreshed lab VM list.
+[2026-06-02T07:35:07.348Z] Opening Add VM flow (attempt 2/4).
+[2026-06-02T07:35:14.468Z] Clicked Add using generic selectors.
+[2026-06-02T07:35:14.484Z] Base selection page detected. Selecting image for vm-os=windows (attempt 2/4).
+[2026-06-02T07:35:27.359Z] Refreshed lab VM list.
+[2026-06-02T07:35:27.359Z] Opening Add VM flow (attempt 3/4).
+[2026-06-02T07:35:34.507Z] Clicked Add using generic selectors.
+[2026-06-02T07:35:34.522Z] Base selection page detected. Selecting image for vm-os=windows (attempt 3/4).
+[2026-06-02T07:35:47.375Z] Refreshed lab VM list.
+[2026-06-02T07:35:47.376Z] Opening Add VM flow (attempt 4/4).
+[2026-06-02T07:35:55.463Z] Clicked Add using generic selectors.
+[2026-06-02T07:35:55.501Z] Base selection page detected. Selecting image for vm-os=windows (attempt 4/4).
+[2026-06-02T07:36:08.395Z] Refreshed lab VM list.
+[2026-06-02T07:36:24.680Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260602-153446\result.json

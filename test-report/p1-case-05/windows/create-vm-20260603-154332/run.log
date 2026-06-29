@@ -1,0 +1,16 @@
+[2026-06-03T07:43:32.126Z] Using current connected page from login session.
+[2026-06-03T07:43:32.308Z] Searching lab: ding0603-e-1
+[2026-06-03T07:43:32.451Z] Opened lab directly from current page: ding0603-e-1
+[2026-06-03T07:43:32.645Z] Collapsed portal search panel.
+[2026-06-03T07:43:32.646Z] Opening Add VM flow (attempt 1/4).
+[2026-06-03T07:43:35.845Z] Clicked Add on Lab Overview command bar.
+[2026-06-03T07:43:38.300Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-03T07:43:39.533Z] Add VM flow is open and create form is visible.
+[2026-06-03T07:43:39.558Z] Using default Virtual machine name from portal.
+[2026-06-03T07:43:39.574Z] Using default User name from portal.
+[2026-06-03T07:43:39.632Z] Switched to saved secret mode.
+[2026-06-03T07:43:40.197Z] Using existing secret from store: ding
+[2026-06-03T07:43:40.229Z] Password section settled in secret mode.
+[2026-06-03T07:43:40.230Z] Validating ARM template before Create.
+[2026-06-03T07:43:40.491Z] Switched to Advanced settings.
+[2026-06-03T07:43:46.888Z] ARM template page opened and JSON content detected.

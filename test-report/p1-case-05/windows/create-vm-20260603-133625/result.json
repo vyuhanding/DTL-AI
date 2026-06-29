@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260603-133625",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-133625",
+  "status": "FAIL",
+  "error": "Error: Did not return to VM create page after closing ARM template.",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260603-133625\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-133625\\screenshots"
+  }
+}

@@ -1,0 +1,7 @@
+[2026-06-02T05:59:37.977Z] Searching lab: ding0602-e-1
+[2026-06-02T05:59:43.281Z] Opening Add VM flow.
+[2026-06-02T05:59:46.998Z] Selecting image for vm-os=linux.
+[2026-06-02T05:59:49.017Z] Using default Virtual machine name from portal.
+[2026-06-02T05:59:49.026Z] Using default User name from portal.
+[2026-06-02T05:59:59.050Z] Secret ding not found. Creating new user secret.
+[2026-06-02T06:00:15.926Z] Failed. Result: test-report\p1-case-05\linux\create-vm-20260602-135936\result.json

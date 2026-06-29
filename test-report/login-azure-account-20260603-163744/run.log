@@ -1,0 +1,4 @@
+[2026-06-03T08:37:44.946Z] Connecting to existing browser session over CDP.
+[2026-06-03T08:37:45.019Z] Login tab strategy: reuse one existing tab; create one only when no tab exists.
+[2026-06-03T08:37:47.933Z] Target account already active: v-yuhanding@microsoft.com
+[2026-06-03T08:37:48.080Z] Completed successfully. Result: D:\DTL-ai\test-report\login-azure-account-20260603-163744\result.json

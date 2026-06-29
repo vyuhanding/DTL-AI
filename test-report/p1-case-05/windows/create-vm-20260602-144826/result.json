@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260602-144826",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-144826",
+  "status": "FAIL",
+  "error": "Error: No clickable selector found. Tried: button:has-text(\"Search\") | input[placeholder*=\"Search\"] | input[aria-label*=\"Search\"]",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260602-144826\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-144826\\screenshots"
+  }
+}

@@ -1,0 +1,19 @@
+[2026-06-02T07:18:52.714Z] Searching lab: ding0602-e-1
+[2026-06-02T07:19:02.853Z] Opened lab from search results: ding0602-e-1
+[2026-06-02T07:19:02.854Z] Opening Add VM flow (attempt 1/4).
+[2026-06-02T07:19:11.953Z] Clicked Add using generic selectors.
+[2026-06-02T07:19:12.006Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-02T07:19:24.952Z] Refreshed lab VM list.
+[2026-06-02T07:19:24.952Z] Opening Add VM flow (attempt 2/4).
+[2026-06-02T07:19:32.861Z] Clicked Add using generic selectors.
+[2026-06-02T07:19:32.878Z] Base selection page detected. Selecting image for vm-os=windows (attempt 2/4).
+[2026-06-02T07:19:45.781Z] Refreshed lab VM list.
+[2026-06-02T07:19:45.781Z] Opening Add VM flow (attempt 3/4).
+[2026-06-02T07:19:53.733Z] Clicked Add using generic selectors.
+[2026-06-02T07:19:53.752Z] Base selection page detected. Selecting image for vm-os=windows (attempt 3/4).
+[2026-06-02T07:20:06.649Z] Refreshed lab VM list.
+[2026-06-02T07:20:06.650Z] Opening Add VM flow (attempt 4/4).
+[2026-06-02T07:20:14.580Z] Clicked Add using generic selectors.
+[2026-06-02T07:20:14.598Z] Base selection page detected. Selecting image for vm-os=windows (attempt 4/4).
+[2026-06-02T07:20:27.478Z] Refreshed lab VM list.
+[2026-06-02T07:20:43.661Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260602-151838\result.json

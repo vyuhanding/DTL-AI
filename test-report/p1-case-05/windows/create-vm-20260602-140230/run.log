@@ -1,0 +1,3 @@
+[2026-06-02T06:02:35.938Z] Searching lab: ding0602-e-1
+[2026-06-02T06:02:39.784Z] Ensuring lab secret exists: ding
+[2026-06-02T06:03:18.260Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260602-140230\result.json

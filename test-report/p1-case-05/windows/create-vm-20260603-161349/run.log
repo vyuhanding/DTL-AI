@@ -1,0 +1,10 @@
+[2026-06-03T08:13:49.625Z] Using current connected page from login session.
+[2026-06-03T08:13:49.878Z] Searching lab: ding0603-e-1
+[2026-06-03T08:13:51.791Z] Opened lab directly from current page: ding0603-e-1
+[2026-06-03T08:13:51.982Z] Collapsed portal search panel.
+[2026-06-03T08:13:51.982Z] Opening Add VM flow (attempt 1/4).
+[2026-06-03T08:13:52.147Z] VM create form is already visible.
+[2026-06-03T08:13:52.173Z] Using default Virtual machine name from portal.
+[2026-06-03T08:13:52.209Z] Using default User name from portal.
+[2026-06-03T08:13:52.297Z] Saved secret mode was already enabled.
+[2026-06-03T08:14:10.407Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260603-161349\result.json

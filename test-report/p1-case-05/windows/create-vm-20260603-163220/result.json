@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260603-163220",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-163220",
+  "status": "FAIL",
+  "error": "Error: Unable to determine VM name after clicking Create.",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260603-163220\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-163220\\screenshots"
+  }
+}

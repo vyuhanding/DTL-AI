@@ -1,0 +1,6 @@
+[2026-06-03T07:38:12.350Z] CDP endpoint unavailable. Starting Edge with remote debugging on port 9222.
+[2026-06-03T07:38:13.079Z] Connecting to existing browser session over CDP.
+[2026-06-03T07:38:13.309Z] Login tab strategy: reuse one existing tab; create one only when no tab exists.
+[2026-06-03T07:38:24.417Z] Target account not visible yet, attempting account switch: v-yuhanding@microsoft.com
+[2026-06-03T07:38:49.287Z] Account menu is not available in current portal layout, continuing without explicit account switch.
+[2026-06-03T07:38:49.290Z] Completed successfully. Result: D:\DTL-ai\test-report\login-azure-account-20260603-153812\result.json

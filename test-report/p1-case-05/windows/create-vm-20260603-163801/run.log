@@ -1,0 +1,13 @@
+[2026-06-03T08:38:02.070Z] Using current connected page from login session.
+[2026-06-03T08:38:02.800Z] Searching lab: ding0603-e-1
+[2026-06-03T08:38:03.001Z] Opened lab directly from current page: ding0603-e-1
+[2026-06-03T08:38:03.170Z] Collapsed portal search panel.
+[2026-06-03T08:38:03.170Z] Opening Add VM flow (attempt 1/4).
+[2026-06-03T08:38:06.459Z] Clicked Add on Lab Overview command bar.
+[2026-06-03T08:38:06.936Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-03T08:38:47.585Z] Opening Add VM flow (attempt 2/4).
+[2026-06-03T08:39:20.745Z] Opening Add VM flow (attempt 3/4).
+[2026-06-03T08:39:20.992Z] VM create form is already visible.
+[2026-06-03T08:39:21.014Z] Using default Virtual machine name from portal.
+[2026-06-03T08:39:21.046Z] Default User name is not readable yet; will retry later.
+[2026-06-03T08:39:21.180Z] Saved secret mode was already enabled.

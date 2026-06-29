@@ -1,0 +1,5 @@
+[2026-06-03T06:00:24.709Z] Searching lab: ding0603-e-1
+[2026-06-03T06:00:24.859Z] Opened lab directly from current page: ding0603-e-1
+[2026-06-03T06:00:24.860Z] Opening Add VM flow (attempt 1/4).
+[2026-06-03T06:00:28.189Z] Clicked Add on Lab Overview command bar.
+[2026-06-03T06:00:31.790Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).

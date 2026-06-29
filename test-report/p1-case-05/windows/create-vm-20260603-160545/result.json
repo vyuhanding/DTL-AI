@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260603-160545",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-160545",
+  "status": "FAIL",
+  "error": "Error: Unable to confirm secret ding is absent from the secret store; refusing to switch to manual password mode.",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260603-160545\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-160545\\screenshots"
+  }
+}

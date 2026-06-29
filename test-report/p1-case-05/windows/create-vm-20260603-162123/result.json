@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260603-162123",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-162123",
+  "status": "FAIL",
+  "error": "Error: ARM template validation failed: template title or JSON content not detected.",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260603-162123\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-162123\\screenshots"
+  }
+}

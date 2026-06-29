@@ -1,0 +1,5 @@
+[2026-06-03T07:40:08.390Z] CDP endpoint unavailable. Starting Edge with remote debugging on port 9222.
+[2026-06-03T07:40:09.085Z] Connecting to existing browser session over CDP.
+[2026-06-03T07:40:09.258Z] Login tab strategy: reuse one existing tab; create one only when no tab exists.
+[2026-06-03T07:40:17.336Z] Target account already active: v-yuhanding@microsoft.com
+[2026-06-03T07:40:19.070Z] Completed successfully. Result: D:\DTL-ai\test-report\login-azure-account-20260603-154008\result.json

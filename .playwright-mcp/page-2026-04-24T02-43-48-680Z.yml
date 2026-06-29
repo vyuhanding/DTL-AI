@@ -1,0 +1,18 @@
+- iframe [ref=e2]:
+  - application [active] [ref=f1e1]:
+    - progressbar "loadingLabel" [ref=f1e2]:
+      - alert: OneNote is starting.
+    - generic [ref=f1e8]:
+      - toolbar [ref=f1e11]:
+        - generic [ref=f1e13]:
+          - generic [ref=f1e15]: 
+          - generic [ref=f1e16]:
+            - img [ref=f1e28]
+            - generic [ref=f1e37]:
+              - generic [ref=f1e38]: Jie @ Microsoft
+              - generic [ref=f1e39]: 
+            - generic [ref=f1e40]:
+              - generic [ref=f1e42]: 
+              - generic [ref=f1e44]: 
+          - generic [ref=f1e48]: 
+      - main [ref=f1e56]

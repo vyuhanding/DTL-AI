@@ -1,0 +1,15 @@
+[2026-06-02T08:45:42.684Z] Using existing opened portal page from login session.
+[2026-06-02T08:45:42.923Z] Searching lab: ding0602-e-1
+[2026-06-02T08:45:43.082Z] Opened lab directly from current page: ding0602-e-1
+[2026-06-02T08:45:43.082Z] Opening Add VM flow (attempt 1/4).
+[2026-06-02T08:45:46.554Z] Clicked Add on Lab Overview command bar.
+[2026-06-02T08:45:48.759Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-02T08:45:50.176Z] Add VM flow is open and create form is visible.
+[2026-06-02T08:45:50.204Z] Using default Virtual machine name from portal.
+[2026-06-02T08:45:50.222Z] Using default User name from portal.
+[2026-06-02T08:45:50.276Z] Saved secret mode already selected by first role=radio.
+[2026-06-02T08:46:08.013Z] Manual password option not found; continue filling directly.
+[2026-06-02T08:46:08.014Z] Secret ding not found. Filling a new random password in VM form.
+[2026-06-02T08:46:10.364Z] Selected the new password as default.
+[2026-06-02T08:46:10.365Z] Validating ARM template before Create.
+[2026-06-02T08:46:19.153Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260602-164542\result.json

@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260602-144230",
+  "runDir": "test-report\\p1-case-05\\linux\\create-vm-20260602-144230",
+  "status": "FAIL",
+  "error": "Error: Unable to fill password fields after secret lookup failed.",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\linux\\create-vm-20260602-144230\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\linux\\create-vm-20260602-144230\\screenshots"
+  }
+}

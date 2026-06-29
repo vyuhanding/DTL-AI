@@ -1,0 +1,15 @@
+[2026-06-02T07:12:07.947Z] Searching lab: ding0602-e-1
+[2026-06-02T07:12:16.781Z] Opened lab from search results: ding0602-e-1
+[2026-06-02T07:12:16.782Z] Opening Add VM flow (attempt 1/4).
+[2026-06-02T07:12:17.882Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-02T07:12:31.924Z] Refreshed lab VM list.
+[2026-06-02T07:12:31.925Z] Opening Add VM flow (attempt 2/4).
+[2026-06-02T07:12:37.584Z] Base selection page detected. Selecting image for vm-os=windows (attempt 2/4).
+[2026-06-02T07:12:51.440Z] Refreshed lab VM list.
+[2026-06-02T07:12:51.441Z] Opening Add VM flow (attempt 3/4).
+[2026-06-02T07:12:54.488Z] Base selection page detected. Selecting image for vm-os=windows (attempt 3/4).
+[2026-06-02T07:13:07.453Z] Refreshed lab VM list.
+[2026-06-02T07:13:07.455Z] Opening Add VM flow (attempt 4/4).
+[2026-06-02T07:13:10.161Z] Base selection page detected. Selecting image for vm-os=windows (attempt 4/4).
+[2026-06-02T07:13:24.202Z] Refreshed lab VM list.
+[2026-06-02T07:13:40.416Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260602-151205\result.json

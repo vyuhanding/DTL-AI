@@ -1,0 +1,20 @@
+{
+  "operation": "login-azure-account",
+  "stamp": "20260603-155241",
+  "runDir": "D:\\DTL-ai\\test-report\\login-azure-account-20260603-155241",
+  "status": "PASS",
+  "summary": "Azure portal ready with target account: v-yuhanding@microsoft.com",
+  "inputs": {
+    "cdpUrl": "http://127.0.0.1:9222",
+    "portalUrl": "https://ms.portal.azure.com/#home",
+    "targetAccount": "v-yuhanding@microsoft.com",
+    "username": "v-yuhanding@microsoft.com",
+    "hasPassword": false,
+    "autoStartedBrowser": false,
+    "forceNewBrowser": false
+  },
+  "artifacts": {
+    "logFile": "D:\\DTL-ai\\test-report\\login-azure-account-20260603-155241\\run.log",
+    "screenshotDir": "D:\\DTL-ai\\test-report\\login-azure-account-20260603-155241\\screenshots"
+  }
+}

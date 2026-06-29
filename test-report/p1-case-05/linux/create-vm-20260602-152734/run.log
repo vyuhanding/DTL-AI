@@ -1,0 +1,20 @@
+[2026-06-02T07:27:34.887Z] Using existing opened portal page from login session.
+[2026-06-02T07:27:35.091Z] Searching lab: ding0602-e-1
+[2026-06-02T07:27:35.191Z] Opened lab directly from current page: ding0602-e-1
+[2026-06-02T07:27:35.192Z] Opening Add VM flow (attempt 1/4).
+[2026-06-02T07:27:42.614Z] Clicked Add using generic selectors.
+[2026-06-02T07:27:42.631Z] Base selection page detected. Selecting image for vm-os=linux (attempt 1/4).
+[2026-06-02T07:27:55.510Z] Refreshed lab VM list.
+[2026-06-02T07:27:55.511Z] Opening Add VM flow (attempt 2/4).
+[2026-06-02T07:28:02.664Z] Clicked Add using generic selectors.
+[2026-06-02T07:28:02.709Z] Base selection page detected. Selecting image for vm-os=linux (attempt 2/4).
+[2026-06-02T07:28:15.596Z] Refreshed lab VM list.
+[2026-06-02T07:28:15.596Z] Opening Add VM flow (attempt 3/4).
+[2026-06-02T07:28:22.746Z] Clicked Add using generic selectors.
+[2026-06-02T07:28:22.761Z] Base selection page detected. Selecting image for vm-os=linux (attempt 3/4).
+[2026-06-02T07:28:35.612Z] Refreshed lab VM list.
+[2026-06-02T07:28:35.613Z] Opening Add VM flow (attempt 4/4).
+[2026-06-02T07:28:42.700Z] Clicked Add using generic selectors.
+[2026-06-02T07:28:42.718Z] Base selection page detected. Selecting image for vm-os=linux (attempt 4/4).
+[2026-06-02T07:28:55.628Z] Refreshed lab VM list.
+[2026-06-02T07:28:55.754Z] Failed. Result: test-report\p1-case-05\linux\create-vm-20260602-152734\result.json

@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260602-140230",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-140230",
+  "status": "FAIL",
+  "error": "Error: No clickable selector found. Tried: a:has-text(\"My secrets\") | button:has-text(\"My secrets\") | [role=\"treeitem\"]:has-text(\"My secrets\") | text=My secrets",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260602-140230\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-140230\\screenshots"
+  }
+}

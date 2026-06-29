@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260602-153446",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-153446",
+  "status": "FAIL",
+  "error": "Error: Add VM flow did not open successfully after retries.",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260602-153446\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-153446\\screenshots"
+  }
+}

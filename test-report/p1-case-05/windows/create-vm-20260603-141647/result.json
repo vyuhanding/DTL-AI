@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260603-141647",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-141647",
+  "status": "FAIL",
+  "error": "Error: page.goto: Target page, context or browser has been closed",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260603-141647\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260603-141647\\screenshots"
+  }
+}

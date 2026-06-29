@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260602-135031",
+  "runDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-135031",
+  "status": "FAIL",
+  "error": "Error: No clickable selector found. Tried: button:has-text(\"+ Add\") | button:has-text(\"Add\") | text=Add",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\windows\\create-vm-20260602-135031\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\windows\\create-vm-20260602-135031\\screenshots"
+  }
+}

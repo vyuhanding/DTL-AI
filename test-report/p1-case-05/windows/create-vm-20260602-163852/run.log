@@ -1,0 +1,10 @@
+[2026-06-02T08:38:53.375Z] Using existing opened portal page from login session.
+[2026-06-02T08:38:53.651Z] Searching lab: ding0602-e-1
+[2026-06-02T08:38:53.831Z] Opened lab directly from current page: ding0602-e-1
+[2026-06-02T08:38:53.832Z] Opening Add VM flow (attempt 1/4).
+[2026-06-02T08:38:57.262Z] Clicked Add on Lab Overview command bar.
+[2026-06-02T08:38:59.715Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-02T08:39:35.646Z] Opening Add VM flow (attempt 2/4).
+[2026-06-02T08:40:06.031Z] Opening Add VM flow (attempt 3/4).
+[2026-06-02T08:40:36.464Z] Opening Add VM flow (attempt 4/4).
+[2026-06-02T08:41:06.993Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260602-163852\result.json

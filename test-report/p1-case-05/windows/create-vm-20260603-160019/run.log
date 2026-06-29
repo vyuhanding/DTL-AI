@@ -1,0 +1,14 @@
+[2026-06-03T08:00:19.123Z] Using current connected page from login session.
+[2026-06-03T08:00:36.346Z] Searching lab: ding0603-e-1
+[2026-06-03T08:00:36.459Z] Opened lab directly from current page: ding0603-e-1
+[2026-06-03T08:00:36.640Z] Collapsed portal search panel.
+[2026-06-03T08:00:36.641Z] Opening Add VM flow (attempt 1/4).
+[2026-06-03T08:00:39.937Z] Clicked Add on Lab Overview command bar.
+[2026-06-03T08:00:43.016Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-03T08:00:45.847Z] Add VM flow is open and create form is visible.
+[2026-06-03T08:00:45.860Z] Using default Virtual machine name from portal.
+[2026-06-03T08:00:45.877Z] Using default User name from portal.
+[2026-06-03T08:00:50.690Z] Switched to saved secret mode.
+[2026-06-03T08:01:08.392Z] Manual password option not found; continue filling directly.
+[2026-06-03T08:01:08.394Z] Secret ding not found. Filling a new random password in VM form.
+[2026-06-03T08:01:36.023Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260603-160019\result.json

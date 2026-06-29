@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260602-135936",
+  "runDir": "test-report\\p1-case-05\\linux\\create-vm-20260602-135936",
+  "status": "FAIL",
+  "error": "Error: No clickable selector found. Tried: a:has-text(\"Set a user secret\") | button:has-text(\"Set a user secret\") | a:has-text(\"My secrets\") | button:has-text(\"My secrets\") | button:has-text(\"+ Add\") | button:has-text(\"Add\")",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\linux\\create-vm-20260602-135936\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\linux\\create-vm-20260602-135936\\screenshots"
+  }
+}

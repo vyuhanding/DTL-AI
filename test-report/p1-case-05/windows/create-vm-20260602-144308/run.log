@@ -1,0 +1,7 @@
+[2026-06-02T06:43:09.997Z] Searching lab: ding0602-e-1
+[2026-06-02T06:43:14.738Z] Opening Add VM flow.
+[2026-06-02T06:43:19.205Z] Selecting image for vm-os=windows.
+[2026-06-02T06:43:19.297Z] Using default Virtual machine name from portal.
+[2026-06-02T06:43:19.305Z] Using default User name from portal.
+[2026-06-02T06:43:29.326Z] Secret ding not found. Filling a new random password in VM form.
+[2026-06-02T06:43:52.594Z] Failed. Result: test-report\p1-case-05\windows\create-vm-20260602-144308\result.json

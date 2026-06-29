@@ -1,0 +1,11 @@
+{
+  "operation": "create-vm",
+  "stamp": "20260603-133650",
+  "runDir": "test-report\\p1-case-05\\linux\\create-vm-20260603-133650",
+  "status": "FAIL",
+  "error": "Error: page.waitForTimeout: Target page, context or browser has been closed",
+  "artifacts": {
+    "logFile": "test-report\\p1-case-05\\linux\\create-vm-20260603-133650\\run.log",
+    "screenshotDir": "test-report\\p1-case-05\\linux\\create-vm-20260603-133650\\screenshots"
+  }
+}

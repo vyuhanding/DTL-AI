@@ -1,0 +1,12 @@
+[2026-06-02T07:37:11.970Z] Using existing opened portal page from login session.
+[2026-06-02T07:37:12.424Z] Searching lab: ding0602-e-1
+[2026-06-02T07:37:12.571Z] Opened lab directly from current page: ding0602-e-1
+[2026-06-02T07:37:12.572Z] Opening Add VM flow (attempt 1/4).
+[2026-06-02T07:37:19.915Z] Clicked Add using generic selectors.
+[2026-06-02T07:37:19.942Z] Base selection page detected. Selecting image for vm-os=windows (attempt 1/4).
+[2026-06-02T07:37:32.860Z] Refreshed lab VM list.
+[2026-06-02T07:37:32.861Z] Opening Add VM flow (attempt 2/4).
+[2026-06-02T07:37:40.042Z] Clicked Add using generic selectors.
+[2026-06-02T07:37:40.059Z] Base selection page detected. Selecting image for vm-os=windows (attempt 2/4).
+[2026-06-02T07:37:52.958Z] Refreshed lab VM list.
+[2026-06-02T07:37:52.964Z] Opening Add VM flow (attempt 3/4).
